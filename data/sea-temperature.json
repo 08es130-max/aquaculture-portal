@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T11:57:26+09:00",
+  "updatedAt": "2026-12-05T21:14:03+09:00",
   "stations": [
     {
       "id": "owase",
@@ -205,6 +205,6 @@
   ],
   "sourceChecks": {
     "uwajima": "ok",
-    "sukumo": "URLError"
+    "sukumo": "ok"
   }
 }
